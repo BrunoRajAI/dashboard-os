@@ -1,0 +1,21 @@
+[
+  {
+    "property_id": "site-a",
+    "name": "Site A",
+    "domain": "site-a.example",
+    "canonical": "https://site-a.example/",
+    "brand": "Site A",
+    "aliases": "site-a|site a|site-a.example",
+    "project_id": 0,
+    "campaign_id": "0",
+    "database": "us",
+    "device": "desktop",
+    "language": "en",
+    "timezone": "",
+    "competitors": "competitor-1.example|competitor-2.example|competitor-3.example",
+    "seed": "example keyword",
+    "logo": "site-a",
+    "ga4_property": "properties/123456789",
+    "gsc_property": "sc-domain:site-a.example"
+  }
+]
